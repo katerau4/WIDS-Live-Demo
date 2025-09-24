@@ -1,0 +1,7 @@
+name: "Cat Che"
+output_ dir - "."
+
+output: 
+  html_document:
+  theme: flatly
+  text: true
